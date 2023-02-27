@@ -28,7 +28,11 @@
 
 2.Write a C program to check Most Significant Bit (MSB) of a number is set or not.
 
-3.Write a menu driven program to perform temperature conversions.(Celcius to farenheit , Farenheit to celcius , celcius to kelvin , kelvin to farenheit)
+3.Write a menu driven program to perform temperature conversions.
+> * Celcius to farenheit 
+> * Farenheit to celcius 
+> * celcius to kelvin 
+> * kelvin to farenheit
 
 4.Write a c program to find maximum between two  numbers using switch statement.
 
