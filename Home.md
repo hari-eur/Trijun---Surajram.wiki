@@ -46,7 +46,11 @@
 > * Fibonacci series
 > * Armstrong number or not
 
-8.Write a program to implement call  by value and call by reference.(Anything other than swapping of two numbers and sum of two numbers)
+8.Write a program to implement call  by value and call by reference.(Anything other than swapping of two numbers and sum of two numbers).
+
+9.Write a C program to solve a polynomial equation. 
+
+10.Write a C program to find the sum of the digits of a number until a particular digit is reached.
 
 
 
