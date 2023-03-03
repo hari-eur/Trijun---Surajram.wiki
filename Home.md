@@ -36,4 +36,16 @@
 
 4.Write a c program to find maximum between two  numbers using switch statement.
 
+5.Take 5 positive integers as input and we don’t want to read the negative numbers or zeros. If any input is negative or zero then we should read the input again (Hint: use break or continue statement(one of these only must be used))
+
+6.Using nested loops write a program to perform matrix addition and subtraction.
+
+7.Using modular programming write a program to implement the following (implement by passing a values to a function)
+* * Factorial of a number
+* * Power of a number
+* * Fibonacci series
+
+8.Write a program to implement call  by value and call by reference.(Anything other than swapping of two numbers and sum of two numbers)
+
+
 
