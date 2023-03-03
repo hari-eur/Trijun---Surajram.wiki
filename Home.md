@@ -41,9 +41,10 @@
 6.Using nested loops write a program to perform matrix addition and subtraction.
 
 7.Using modular programming write a program to implement the following (implement by passing a values to a function)
-* * Factorial of a number
-* * Power of a number
-* * Fibonacci series
+> * Factorial of a number
+> * Power of a number
+> * Fibonacci series
+> * Armstrong number or not
 
 8.Write a program to implement call  by value and call by reference.(Anything other than swapping of two numbers and sum of two numbers)
 
