@@ -52,5 +52,30 @@
 
 10.Write a C program to find the sum of the digits of a number until a particular digit is reached.
 
+## Module 3 - Tasks
+
+1.Write a C program using file inclusion to compute:
+> * The simple interest 
+> * Compound interest
+
+2.Write a program to concatenate two integers using macros
+
+3.Write a c program to find the class of an IP address
+
+4.Write a C prgogram using matrix to mimic the tic tac toe game (pass matrices to a function)
+
+5.Write a program using Arrays to find the age (in years months and days)of a person given the year of birth(Make sure to include the leap years also)
+
+6.Given a string , write a program to convert it to hexadecimal
+
+7.Write a C program to remove the characters if two consecutive characters in the string are same. (Eg. Apple ---> ale)
+
+8.Create your own header files and perform sum and avg of n numbers.
+
+9.Write a Program to implement linear search and binary search and suggest which one is better in terms of time complexity.
+
+10.Sort the given n numbers using Bubble sort and selection sort.(Make sure that the program works for any number of inputs) and suggest which one is better in terms of time complexity. 
+
+
 
 
