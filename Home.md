@@ -77,5 +77,27 @@
 10.Sort the given n numbers using Bubble sort and selection sort.(Make sure that the program works for any number of inputs) and suggest which one is better in terms of time complexity. 
 
 
+## Module 3 - Tasks
+
+1. Write a C program to perform all the string operations using string functions in C
+
+2. Using char lib functions perform the following
+> * Identify the number of alphabets, digits in  a string
+> * Identifies the number of uppercase and lowercase alphabets in a string and converts the uppercase to lowercase.
+> * Program  that prints each word in a new line
+> * Identify white space in a string and remove it
+> * Count the punctuation marks in a string
+
+3. Write a c program to print the fibonacci series in the range 1-75 and perform debugging using GDB
+
+4. Using pointer arithmetic perform
+> * Incrementing a pointer
+> * Decrementing a pointer
+> * Pointer comparisons
+> * Pointer Addition
+> * Pointer Subtraction.
+
+
+
 
 
