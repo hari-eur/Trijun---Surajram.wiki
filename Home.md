@@ -77,7 +77,7 @@
 10.Sort the given n numbers using Bubble sort and selection sort.(Make sure that the program works for any number of inputs) and suggest which one is better in terms of time complexity. 
 
 
-## Module 3 - Tasks
+## Module 4 - Tasks
 
 1. Write a C program to perform all the string operations using string functions in C
 
