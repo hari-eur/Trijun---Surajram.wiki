@@ -97,6 +97,20 @@
 > * Pointer Addition
 > * Pointer Subtraction.
 
+## Module 5 - Tasks
+
+1. Write a program in C using structures to mimic a book library.
+
+2. Using nested structures represent the simple operations carried out in a university or college for a student management system.
+
+3. Using files perform the following operations
+> * Open a file and write your details to the file
+> * Enter to the file your address and phone number as a string
+> * Read from the console the food preferences and store in the file
+> * Perform block read and write operations on the file
+> * Perform random access on the files
+
+
 
 
 
